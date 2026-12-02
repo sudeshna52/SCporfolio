@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sudeshna Chakraborty — Data Analyst, Data Engineer and Data Scientist portfolio." />
+  <title>Sudeshna Chakraborty | Data Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="nav wrap">
+      <a class="brand" href="#home"><span class="brand-mark">S</span> Sudeshna</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#solve">What I Solve</a><a href="#why">Why Hire Me</a><a href="#research">Research</a>
+        <a href="#education">Education</a><a href="#dashboard">Dashboard</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">✉ Hire me</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="availability"><i></i> AVAILABLE FOR OPPORTUNITIES</div>
+        <h1>Sudeshna<br><span>Chakraborty</span></h1>
+        <p class="role-line">Data Analyst · Data Engineer · Data Scientist · <strong id="typedRole"></strong><b class="cursor">|</b></p>
+        <p class="hero-description">I specialize in transforming complex datasets into meaningful business insights through data analytics, SQL, Power BI, and modern data engineering practices. Passionate about solving real-world business problems using data-driven decision-making, visualization, ETL pipelines, and predictive analytics.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="resumeSC.pdf" download>⇩ Download Resume</a>
+          <a class="btn btn-outline" href="#projects">View Projects </a>
+          <a class="btn btn-quiet"  href="mailto:sudeshnachakraborty8552@gmail.com?subject=Let's%20Connect"> Let's Connect↗ </a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/sudeshna52" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/sudeshna-chakraborty-18b536214/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+          <span class="social-rule"></span><a class="scroll-link" href="#about">Scroll ↓</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="art-label label-top">Power BI Dashboards <strong>3+</strong></div>
+        <canvas id="orbCanvas" aria-label="Animated data network illustration"></canvas>
+        <div class="art-label label-bottom">SQL · ETL · BI <strong>Ready</strong></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-kicker">✧ ABOUT</div>
+      <h2>Analyst first. Developer next. Engineer always.</h2>
+      <div class="about-layout">
+        <aside class="profile-card">
+          <div class="avatar"> <img src="profile.jpeg" alt="Sudeshna Chakraborty"></div>
+          <h3>Sudeshna Chakraborty</h3><p class="muted small">Data Analyst · BI Developer · Data Engineer</p>
+          <div class="profile-fact"><span>⌂</span><div><small>HIGHEST EDUCATION</small><b>M.E. CSE</b></div></div>
+          <div class="profile-fact"><span>▣</span><div><small>FOCUS</small><b>Analytics · BI · Data Engineering</b></div></div>
+          <div class="profile-fact"><span>⌖</span><div><small>LOCATION</small><b>India</b></div></div>
+          <div class="profile-fact"><span>⌖</span><div><small>MOBILE</small><b>+91 8910588324</b></div></div>
+          <div class="profile-fact"><span>✉</span><div><small>EMAIL</small><b>sudeshnachakraborty8552@gmail.com</b></div></div>
+          
+        </aside>
+        <div class="about-content">
+          <p>I am a Computer Science postgraduate with a strong passion for Data Analytics, Business Intelligence, Data Engineering and Data Science. My expertise lies in <b>SQL, Python, Power BI, Excel, ETL, Data Modeling and Dashboard Development.</b> I enjoy extracting insights from complex datasets, designing interactive dashboards, automating reporting workflows and building scalable data solutions. Alongside analytics, I have conducted research in Deep Learning and Computer Vision, giving me a foundation in advanced AI techniques.</p>
+          <div class="stats-grid">
+            <div class="stat"><strong>3+</strong><span>Power BI Dashboards</span></div>
+            <div class="stat"><strong>30+</strong><span>Analytics Tools & Skills</span></div>
+            <div class="stat"><strong>3</strong><span>IEEE Publications</span></div>
+            <div class="stat"><strong>2</strong><span>Degrees</span></div>
+            <div class="stat"><strong>10+</strong><span>Certifications</span></div>
+            <div class="stat"><strong>100%</strong><span>Data-Driven Mindset</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="skills">
+      <div class="section-kicker">✧ SKILLS</div><h2>A full-stack data toolkit</h2>
+      <p class="section-subtitle">From raw ingestion to production ML — the tools I reach for daily.</p>
+      <div class="skill-categories">
+        <article class="skill-card"><h3>▥ &nbsp;Data Analytics <em>★★★★★</em></h3><div class="pills"><span>Power BI</span><span>SQL</span><span>Excel</span><span>Power Query</span><span>DAX</span><span>Data Cleaning</span><span>Data Visualization</span><span>Business Analytics</span><span>KPI Reporting</span><span>Statistical Analysis</span><span>Pandas</span><span>NumPy</span></div></article>
+        <article class="skill-card featured"><h3>▤ &nbsp;Data Engineering <em>★★★★☆</em></h3><div class="pills"><span>ETL</span><span>Data Modeling</span><span>Data Transformation</span><span>Data Warehousing</span><span>SQL Optimization</span><span>Data Pipelines</span><span>MySQL</span><span>Oracle SQL</span><span>MongoDB</span></div></article>
+        <article class="skill-card"><h3>⌁ &nbsp;Data Science <em>★★★★☆</em></h3><div class="pills"><span>Python</span><span>Machine Learning</span><span>Data Mining</span><span>Predictive Analytics</span><span>Feature Engineering</span><span>Model Evaluation</span><span>Statistics</span></div></article>
+        <article class="skill-card"><h3>♧ &nbsp;AI & Deep Learning <em>★★★☆☆</em></h3><div class="pills"><span>CNN</span><span>GAN</span><span>LSTM</span><span>Computer Vision</span><span>Audio Forensics</span><span>Deep Learning</span><span>Research</span></div></article>
+      </div>
+      <div class="proficiency">
+        <div class="meter"><div><b>Power BI</b><strong>95%</strong></div><span style="--level:95%"></span></div>
+        <div class="meter"><div><b>SQL</b><strong>92%</strong></div><span style="--level:92%"></span></div>
+        <div class="meter"><div><b>Excel</b><strong>92%</strong></div><span style="--level:92%"></span></div>
+        <div class="meter"><div><b>Data Visualization</b><strong>93%</strong></div><span style="--level:93%"></span></div>
+        <div class="meter"><div><b>ETL & Data Modeling</b><strong>88%</strong></div><span style="--level:88%"></span></div>
+        <div class="meter"><div><b>Python & Pandas</b><strong>90%</strong></div><span style="--level:90%"></span></div>
+        <div class="meter"><div><b>Machine Learning</b><strong>82%</strong></div><span style="--level:82%"></span></div>
+        <div class="meter"><div><b>Deep Learning Research</b><strong>78%</strong></div><span style="--level:78%"></span></div>
+      </div>
+      <div class="tech-marquee"><span class="teck-title">TECH STACK</span><div class="tech-track"><div class="tech-scroll"><b>Excel</b><b>Python</b><b>PowerBI</b><b>SQL</b><b>Pandas</b><b>NumPy</b><b>Power Query</b><b>DAX</b><b>MySQL</b><b>Oracle SQL</b><b>MongoDB</b><b>Git</b><b>GitHub</b><b>Tableau</b><b>JAVA</b><b>HTML</b><b>CSS</b><b>javasript</b><b>C</b><b>C++</b> </div></div></div>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <div class="section-kicker">✧ FEATURED DATA ANALYTICS PROJECTS</div><h2>Dashboards that drive decisions</h2>
+      <p class="section-subtitle">Executive-grade Power BI dashboards built end-to-end — from raw data to KPIs leadership can use.</p>
+      <div class="filter-row"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="bi">Power BI</button><button class="filter" data-filter="python">Python</button><button class="filter" data-filter="ai">AI / ML</button></div>
+      <div class="project-grid">
+        <article class="project-card" data-type="bi"><div class="dashboard-preview sales"><div class="preview-top">▦ SALES REPORT <span>••••</span></div><div class="project-image"><img src="Financial.png" alt="Executive Financial Dashboard"></div></div><div class="project-body"><h3>Executive Financial Dashboard</h3><p>Executive-level Power BI dashboard using DAX and Power Query to analyze financial KPIs, profitability, sales performance and regional insights for decision-making.</p><div class="pills"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Excel</span></div><div class="project-links"></div></div><div class="project-links"> <a href="https://github.com/sudeshna52/finanacial-Report" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a></article>
+        <article class="project-card" data-type="bi"><div class="dashboard-preview people"><div class="preview-top">▦ PEOPLE ANALYTICS <span>••••</span></div><div class="project-image"><img src="hr.png" alt="HR analytics Dashboard"></div></div><div class="project-body"><h3>HR Analytics Dashboard</h3><p>Monitors workforce performance, salary trends, employee demographics, retention, attrition and departmental KPIs through interactive Power BI visualizations.</p><div class="pills"><span>Power BI</span><span>DAX</span><span>SQL</span></div><div class="project-links"></div></div><div class="project-links"> <a href="https://github.com/sudeshna52/HR-DETAILS" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a></article>
+        <article class="project-card" data-type="bi"><div class="dashboard-preview fifa"><div class="preview-top">▦ FIFA RECORD DASHBOARD <span>••••</span></div><div class="project-image"><img src="Fifa.png" alt="FIFA Player analytics Dashboard"></div></div><div class="project-body"><h3>FIFA Player Analytics Dashboard</h3><p>Interactive dashboard analyzing 17,000+ FIFA players — ratings, market values, nationality distributions and club statistics.</p><div class="pills"><span>Power BI</span><span>Pandas</span><span>Python</span></div><div class="project-links"></div></div><div class="project-links"> <a href="https://github.com/sudeshna52/FifaRecords" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a></article>
+        <article class="project-card" data-type="bi"><div class="dashboard-preview fifa"><div class="preview-top">▦ FERRYTICKET <span>••••</span></div><div class="project-image"><img src="Ferry.png" alt="Ferry ticket demand Dashboard"></div></div><div class="project-body"><h3>Ferry Ticket Demand Forecasting Dashboard</h3><p>A predictive decision-support system for forecasting short-term Toronto Island ferry ticket demand using statistical and machine learning models.The project compares multiple forecasting approaches across different forecast horizons and presents the results through an interactive Streamlit dashboard.</p><div class="pills"><span>Python</span><span>ARIMA MODEL</span><span>Power BI</span></div><div class="project-links"></div></div><div class="project-links"> <a href="https://github.com/sudeshna52/FerryTicket" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a></article>
+        <article class="project-card" data-type="bi"><div class="dashboard-preview fifa"><div class="preview-top">▦ RESTAURANT PROFITABILITY ANALYSIS <span>••••</span></div><div class="project-image"><img src="Restaurant.png" alt="Profitability analysis Dashboard"></div></div><div class="project-body"><h3>Cost Structure and Channel-Wise Profitability Analysis for Multi-Channel Restaurants</h3><p>The project evaluates revenue, operating costs, platform commissions, delivery logistics costs, profit margins, profitability per order, and profitability risk. An interactive Streamlit dashboard was developed to allow users to explore profitability by cuisine type, business segment, and channel.</p><div class="pills"><span>Python</span><span>notebook</span></div><div class="project-links"></div></div><div class="project-links"> <a href="https://github.com/sudeshna52/RestaurantProfitabilityAnalysis" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a></article>
+        <article class="project-card" data-type="bi"><div class="dashboard-preview fifa"><div class="preview-top">▦ ONLINE RETAIL <span>••••</span></div>pan><div class="project-image"><img src="retail.png" alt="Online Retails Dashboard"></div>></div><div class="project-body"><h3>Data Ingestion, Cleaning & Preprocessing with Pandas</h3><p>The project was developed using Python and Pandas, with OpenPyXL used for reading the Excel dataset. Git and GitHub were used for version control. The project repository contains the Python cleaning script, cleaned dataset, documentation, Git configuration files, and the original Excel dataset used during local processing.</p><div class="pills"><span>Power BI</span><span>EXCEL</span><span>Python</span></div><div class="project-links"></div></div><div class="project-links"> <a href="https://github.com/sudeshna52/OnlineRetail" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a></article>       
+      </div>
+    </section>
+
+    <section class="section wrap" id="solve"><div class="section-kicker">✧ WHAT I LOVE SOLVING</div><h2>Turning data challenges into clarity</h2><div class="solve-grid"><article><b>01</b><h3>Disconnected data</h3><p>Bring scattered datasets together with structured SQL, cleaning and transformation workflows.</p></article><article><b>02</b><h3>Unclear performance</h3><p>Translate business questions into KPIs, dashboards and clear visual stories.</p></article><article><b>03</b><h3>Manual reporting</h3><p>Build repeatable data preparation and reporting processes that reduce repetitive work.</p></article></div></section>
+
+    <section class="section wrap" id="why"><div class="section-kicker">✧ FOR RECRUITERS</div><h2>Why Hire Me?</h2><p class="section-subtitle">Ready to contribute to Data Analyst, BI Analyst, Data Engineer and Data Scientist teams.</p><div class="hire-grid"><div>✓ &nbsp;Strong SQL Foundation</div><div>✓ &nbsp;Dashboard Development</div><div>✓ &nbsp;Business Intelligence</div><div>✓ &nbsp;Data Cleaning</div><div>✓ &nbsp;ETL Knowledge</div><div>✓ &nbsp;Data Visualization</div><div>✓ &nbsp;Research Mindset</div><div>✓ &nbsp;Fast Learner</div><div>✓ &nbsp;Strong Analytical Thinking</div></div><div class="center-actions"><a class="btn btn-primary" href="resume.pdf" download>⇩ Download Resume</a><a class="btn btn-outline" href="mailto:sudeshnachakraborty8552@gmail.com">✉ Email Me</a><a class="btn btn-outline" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">in Connect on LinkedIn</a></div></section>
+
+    <section class="section wrap" id="research"><div class="section-kicker">✧ RESEARCH & ADVANCED ANALYTICS</div><h2>IEEE Publications</h2><p class="section-subtitle">Research extending analytics work into deep learning and computer vision.</p><div class="research-list">
+      <details open><summary><small>IEEE PUBLICATION 1</small><b>Deepfake Detection Using Facial Expression Analysis</b></summary><p>Temporal LSTM over facial-action-unit sequences to distinguish real from generated faces via micro-expression inconsistencies.</p><div class="pills"><span>LSTM</span><span>Facial Action Units</span><span>Sequence Learning</span><span>Temporal Features</span><a href="https://ieeexplore.ieee.org/document/11452902"   target="_blank"   rel="noopener noreferrer"   class="ieee-link">  ♙ Published link in IEEE  </a></div></details>
+      <details><summary><small>IEEE PUBLICATION 2</small><b>Bridging Quality and Clarity in Image Dehazing</b></summary><p>GAN-based image enhancement and restoration for improved visibility in foggy conditions.</p><div class="pills"><span>GAN</span><span>Image Processing</span><span>Computer Vision</span><a href="https://ieeexplore.ieee.org/document/11507636"   target="_blank"   rel="noopener noreferrer"   class="ieee-link">  ♙ Published link in IEEE  </a></div></details>
+      <details><summary><small>IEEE PUBLICATION 3</small><b>Audio Deepfake Detection under Real-world Manipulations</b></summary><p>Audio deepfake detection using deep learning techniques and attention-based feature fusion.</p><div class="pills"><span>CNN</span><span>Audio Forensics</span><span>Deep Learning</span><a href="https://ieeexplore.ieee.org/document/11575879"   target="_blank"   rel="noopener noreferrer"   class="ieee-link">  ♙ Published link in IEEE  </a></div></details>
+    </div></section>
+
+    
+<section class="section wrap" id="education">
+  <div class="section-kicker">✧ JOURNEY</div>
+  <h2>Education, Certifications & Internships</h2>
+
+  <div class="education-layout">
+
+    <!-- LEFT COLUMN: EDUCATION -->
+    <div>
+      <h3 class="subhead">Timeline</h3>
+      <div class="timeline">
+        <article>
+          <small>2024–2026</small>
+          <h3>M.E. Computer Science Engineering</h3>
+          <p>Chandigarh University</p>
+          <span>CGPA 7.4</span>
+        </article>
+
+        <article>
+          <small>2020–2024</small>
+          <h3>B.Tech Computer Science Engineering</h3>
+          <p>Coochbehar Government Engineering College</p>
+          <span>CGPA 8.6</span>
+        </article>
+
+        <article>
+          <small>2019</small>
+          <h3>Higher Secondary Education</h3>
+          <p>West Bengal Council of Higher Secondary Education</p>
+          <span>82.8%</span>
+        </article>
+
+        <article>
+          <small>2017</small>
+          <h3>Secondary Education</h3>
+          <p>West Bengal Board of Secondary Education</p>
+          <span>85.14%</span>
+        </article>
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: CERTIFICATIONS + INTERNSHIPS -->
+    <div>
+      <h3 class="subhead">Certifications</h3>
+
+      <div class="cert-grid">
+        
+        <div>♙<b>Accenture</b></div>
+        <div>♙<b>British Airways</b></div>
+        <div>♙<b>Cognizant</b></div>
+        <div>♙<b>Goldman Sachs</b></div>
+        <div>♙<b>J.P. Morgan</b></div>
+        <div>♙<b>Tata Group</b></div>
+        <div>♙<b>Two Sigma</b></div>
+        <div>♙<b>Walmart USA</b></div>
+      </div>
+
+      <!-- INTERNSHIPS -->
+      
+<h3 class="subhead internship-heading">Internships</h3>
+
+<div class="internship-list">
+
+    <details class="internship-card">
+        <summary> <div>  <h3>Unified Mentor Private Limited</h3><span>Data Analyst</span> </div> <i class="fa-solid fa-chevron-down"></i> </summary>
+
+        <div class="internship-details"> <small>July 2026 – September 2026</small>
+            <p>  Worked on data cleaning, EDA, profitability analysis, demand forecasting, and interactive dashboards using Python, Pandas, Streamlit, and Power BI. Explored Tableau and RBI-related concepts.  </p>
+        </div>
+        
+        
+    </details>
+
+    <details class="internship-card">
+        <summary>
+            <div>
+                <h3>RabTech Academy</h3>
+                <span>Data Analytics & Business Intelligence</span>
+            </div>
+            <i class="fa-solid fa-chevron-down"></i>
+        </summary>
+
+        <div class="internship-details">
+            <small>September 2026 – October 2026</small>
+            <p>
+                Completed a 30-day remote internship involving
+                data cleaning, EDA, statistical analysis, KPI
+                dashboard development, and executive reporting
+                using Pandas.
+            </p>
+        </div>
+
+    </details>
+     
+    <details class="internship-card">
+        <summary>
+            <div>
+                <h3>TCS</h3>
+                <span>YOUTH EMPOWERMENT PROGRAM</span>
+            </div>
+            <i class="fa-solid fa-chevron-down"></i>
+        </summary>
+
+        <div class="internship-details">
+            <small>Jan 2024-Feb 2024</small>
+            <p> Completed industry-oriented training in professional communication, problem-solving, workplace readiness, and emerging technologies. </p>
+        </div>
+
+    </details>
+</div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+    <section class="section wrap dashboard-section" id="dashboard"><div class="section-kicker">✧ ANALYTICS SNAPSHOT</div><h2>Data mindset in action</h2><p class="section-subtitle">A compact overview of the areas I work across.</p><div class="snapshot-grid"><div class="snapshot-card"><span>Analytics</span><strong>Insight → Action</strong><div class="bars"><i style="height:42%"></i><i style="height:70%"></i><i style="height:58%"></i><i style="height:88%"></i><i style="height:76%"></i><i style="height:100%"></i></div></div><div class="snapshot-card"><span>Workflow</span><strong>Extract · Transform · Analyze</strong><div class="workflow"><i>DATA</i><b>→</b><i>ETL</i><b>→</b><i>INSIGHT</i></div></div><div class="snapshot-card"><span>Focus areas</span><strong>Business Intelligence</strong><div class="focus-tags"><i>SQL</i><i>Power BI</i><i>Python</i><i>ETL</i><i>Analytics</i></div></div></div></section>
+
+    
+       
+    
+<section class="contact-journey" id="contact" >
+    <div class="section-kicker">✧ CONTACT </div><h2>Let's build something intelligent</h2><p class="section-subtitle">Open to data analytics opportunities, research collaborations and consulting engagements.</p>
+    
+
+    <div class="contact-flow">
+
+        <a href="mailto:sudeshnachakraborty8552@gmail.com"
+           class="contact-node email" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+        </a>
+
+        <a href="https://github.com/sudeshna52"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-node github" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/sudeshna-chakraborty-18b536214/"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-node linkedin" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://leetcode.com/u/sudeshna25/"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-node leetcode" aria-label="LeetCode">
+            <i class="fa-solid fa-code"></i>
+        </a>
+
+    </div>
+</section>
+
+  </main>
+  <p class="footer-tagline">
+    "Transforming data into business value through analytics,
+    visualization, and intelligent decision-making."
+</p>
+
+<div class="tagline-divider"></div>
+
+
+  <footer>© 2026 Sudeshna Chakraborty · Built with curiosity and data.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
